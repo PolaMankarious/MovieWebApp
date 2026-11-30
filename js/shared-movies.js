@@ -1,4 +1,4 @@
-// CineScope shared movie catalog — replace js/shared-movies.js with this file.
+
 window.CINESCOPE_SHARED_MOVIES = [
   {
     "id": 1,
